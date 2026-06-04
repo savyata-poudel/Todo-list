@@ -1,0 +1,27 @@
+[
+    {
+        "task": "to learn python",
+        "completed": false
+    },
+    {
+        "task": "learn driving",
+        "completed": true,
+        "due_date": "2026-06-22"
+    },
+    {
+        "task": "go hiking",
+        "completed": false,
+        "due_date": "2026-06-10"
+    },
+    {
+        "task": "go chitwan",
+        "completed": false,
+        "due_date": "2026-08-12"
+    },
+    {
+        "task": "go to walk",
+        "completed": false,
+        "due_date": "2026-07-12",
+        "priority": "Medium"
+    }
+]
